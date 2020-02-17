@@ -1,0 +1,1 @@
+Welcome to Leo Wiki Page! In our group, my role is system analyst, we didn't decided our responsibilities because our group just formed a weeks ago, but my responsibilities will be creating and designing the system, in the system need use case diagram and UML diagram, it also need the test plan to make sure the system is working.
